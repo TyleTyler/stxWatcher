@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@1,89.2,100..900&display=swap');
+@font-face {
+  font-family: 'ForceBattle';
+  src: url('./assets/forceBattle.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@keyframes scaleProgress {
+  0% {
+    transform: scaleY(0);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+
+.defaultText{
+  font-family: 'Roboto', sans-serif;
+  font-style: italic;
+}
+
+html, body, #root {
+  height: 100vh;
+  width: 100vw;
+  background-color: #3e2624;
+  font-family: 'ForceBattle', 'IBM Plex Sans', sans-serif;
+}
+
+
+.logo{
+  height: 100%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.navigationText {
+  font-family: 'ForceBattle', sans-serif;
+  color: #EEC148;
+  font-size: 1.125rem; /* Equivalent to text-lg */
+  transition: color 0.3s ease;
+  column-gap: 3rem;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.navigationText:hover {
+  color: #bfa02e; /* darker shade of #EEC148 */
+}
+
+
+#searchButton:hover {
+  background-color: #594234;
+  color: #A78937;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}   
+
+.searchSection{
+  font-family: 'Roboto', sans-serif;
+   position: absolute;
+   top: 50%;
+   right: 50%;
+   transform: translateY(-50%) translateX(50%);
+}
+
+.searchBar:focus {
+  outline: none;
+}
+#searchResults::-webkit-scrollbar {
+    width: 20px; /* Width of the vertical scrollbar */
+}
+        
+#searchResults::-webkit-scrollbar-track {
+    border-radius: 8px;
+    background-position: -5px;
+    background-repeat: repeat-y;
+    background-size: 50px;
+    background-color: #3e2624; /* Dark background for the scrollbar track */
+}
+        
+
+.progressBar{
+      height: 1rem;
+    background: #EEC148;
+    border-radius: 15rem;
+    position: absolute;
+    width: 1%;
+    right: 6px;
+    height: 72%;
+    top: 7.7rem;
+    transform-origin: 0 50%;
+    animation: scaleProgress auto linear;
+}
+
+.searchResultItem:hover{
+  filter: brightness(0.50);
+}
+
+.defaultButton{
+  @apply 
+    bg-[#8B6853]
+    text-[#EEC148]
+    text-2xl
+    font-bold
+    rounded-lg
+    w-fit
+    h-fit
+    text-base
+    cursor-pointer
+ 
+}
